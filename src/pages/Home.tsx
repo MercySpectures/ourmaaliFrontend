@@ -360,8 +360,8 @@ export const Home: React.FC<HomeProps> = ({
 
         <div className="container" style={{ position: 'relative', zIndex: 2 }}>
           <div className="section-title-wrap text-center" style={{ marginBottom: '4rem' }}>
-            <span className="section-subtitle" style={{ color: 'var(--primary-main)' }}>Plant Care Science</span>
-            <h2 className="section-title" style={{ color: '#FFF', fontSize: '2.5rem' }}>The Potting Care Blueprint</h2>
+            <span className="section-subtitle" style={{ color: 'var(--highlight-yellow)', display: 'inline-block', backgroundColor: 'rgba(255,255,255,0.1)', padding: '0.4rem 1rem', borderRadius: '30px', fontWeight: '800' }}>🔬 Plant Care Science</span>
+            <h2 className="section-title" style={{ color: '#FFF', fontSize: '2.8rem', marginTop: '1rem' }}>The Potting Care Blueprint</h2>
             <p style={{ color: 'rgba(255,255,255,0.7)', marginTop: '0.5rem', maxWidth: '600px', margin: '0.5rem auto 0 auto' }}>
               Every part of your plant requires tailored minerals. Hover over each card to see the bio-network in action.
             </p>
@@ -701,7 +701,9 @@ export const Home: React.FC<HomeProps> = ({
               { title: 'Lush Snake Plant setup', label: 'Indore balcony garden', img: '/images/hero.png' },
               { title: 'GrowTab tablet application', label: 'Root zone placement', img: '/images/growtab.png' },
               { title: 'Misting Mogra Jasmine', label: 'Summer bloom results', img: '/images/sprays.png' },
-              { title: 'Mixing Vermicompost media', label: 'Potting mix preparation', img: '/images/soil.png' }
+              { title: 'Mixing Vermicompost media', label: 'Potting mix preparation', img: '/images/soil.png' },
+              { title: 'Happy Monstera Unboxing', label: 'Living room transformation', img: '/images/happy_farmer_1.png' },
+              { title: 'Organic Kitchen Garden', label: 'Fresh rooftop veggies', img: '/images/happy_farmer_3.png' }
             ].map((reel, idx) => (
               <div className="reel-card" key={idx}>
                 <img src={reel.img} alt={reel.title} />
@@ -822,28 +824,28 @@ export const Home: React.FC<HomeProps> = ({
               <tbody>
                 <tr>
                   <td><strong>Toxicity Profile</strong></td>
-                  <td className="highlight-col">🌱 100% Non-Toxic (Safe for Kids & Pets)</td>
-                  <td>❌ Toxic compounds (requires gloves/masks)</td>
+                  <td className="highlight-col">🌱 100% Non-Toxic (Safe for Kids &amp; Pets)</td>
+                  <td style={{ color: 'var(--text-muted)' }}>❌ Toxic compounds (requires gloves/masks)</td>
                 </tr>
                 <tr>
                   <td><strong>Soil Health Impact</strong></td>
-                  <td className="highlight-col">🌱 Stimulates microbial activity & aeration</td>
-                  <td>❌ Depletes soil minerals & kills good bacteria</td>
+                  <td className="highlight-col">🌱 Stimulates microbial activity &amp; aeration</td>
+                  <td style={{ color: 'var(--text-muted)' }}>❌ Depletes soil minerals &amp; kills good bacteria</td>
                 </tr>
                 <tr>
                   <td><strong>Root Burn Risk</strong></td>
                   <td className="highlight-col">🌱 Zero risk (slow, balanced release)</td>
-                  <td>❌ High risk of acid salt accumulation & leaf burn</td>
+                  <td style={{ color: 'var(--text-muted)' }}>❌ High risk of acid salt accumulation &amp; leaf burn</td>
                 </tr>
                 <tr>
                   <td><strong>Mineral Diversity</strong></td>
-                  <td className="highlight-col">🌱 8+ micronutrients & amino humates</td>
-                  <td>❌ High NPK content only (no trace minerals)</td>
+                  <td className="highlight-col">🌱 8+ micronutrients &amp; amino humates</td>
+                  <td style={{ color: 'var(--text-muted)' }}>❌ High NPK content only (no trace minerals)</td>
                 </tr>
                 <tr>
                   <td><strong>Residual Coating</strong></td>
                   <td className="highlight-col">🌱 Leaves digest formula clean</td>
-                  <td>❌ White salt streaks block stomata pores</td>
+                  <td style={{ color: 'var(--text-muted)' }}>❌ White salt streaks block stomata pores</td>
                 </tr>
               </tbody>
             </table>
@@ -1077,10 +1079,10 @@ export const Home: React.FC<HomeProps> = ({
 
             {/* Quantity Stepper & Buy Box */}
             <div className="details-action-row" style={{ marginTop: '2rem', display: 'flex', gap: '1rem', alignItems: 'center' }}>
-              <div className="qty-counter" style={{ display: 'flex', border: '1px solid var(--border-color)', borderRadius: '4px', overflow: 'hidden', backgroundColor: 'var(--bg-white)' }}>
-                <button className="qty-btn flex-center" onClick={() => setSpotlightQty(q => q > 1 ? q - 1 : 1)} style={{ width: '40px', height: '40px', cursor: 'pointer', transition: 'var(--transition-fast)' }}><Minus size={14} /></button>
-                <span className="qty-val flex-center" style={{ width: '40px', fontWeight: 700 }}>{spotlightQty}</span>
-                <button className="qty-btn flex-center" onClick={() => setSpotlightQty(q => q + 1)} style={{ width: '40px', height: '40px', cursor: 'pointer', transition: 'var(--transition-fast)' }}><Plus size={14} /></button>
+              <div className="qty-counter">
+                <button className="qty-btn" onClick={() => setSpotlightQty(q => q > 1 ? q - 1 : 1)}><Minus size={14} /></button>
+                <span className="qty-val">{spotlightQty}</span>
+                <button className="qty-btn" onClick={() => setSpotlightQty(q => q + 1)}><Plus size={14} /></button>
               </div>
               <button className="btn btn-primary" style={{ flexGrow: 1, padding: '1rem', fontSize: '0.9rem', borderRadius: '6px' }} onClick={() => onAddToCart(growtabProduct, spotlightQty)}>
                 Add to Cart (₹{growtabProduct.mrp * spotlightQty})
@@ -1098,16 +1100,8 @@ export const Home: React.FC<HomeProps> = ({
             <h2 className="section-title" style={{ fontSize: '2.5rem', fontWeight: '800' }}>1,00,000+ plant parents and counting.</h2>
           </div>
 
-          <div
-            className="horizontal-scroll-container"
-            id="testimonials-carousel"
-            style={{
-              paddingBottom: '1rem',
-              display: 'flex',
-              gap: '1.5rem',
-              overflowX: 'auto'
-            }}
-          >
+          <div className="reviews-marquee-container">
+            <div className="reviews-marquee-track">
             {[
               {
                 text: "My Monstera came bigger, bushier than expected - and alive after 3 days in transit to Jaipur.",
@@ -1136,6 +1130,20 @@ export const Home: React.FC<HomeProps> = ({
                 location: "Delhi",
                 bg: "#E6E8E3",
                 color: "#1F2925"
+              },
+              {
+                text: "The nutrition spray works like magic! My orchids bloomed within two weeks of first application.",
+                name: "Kavita Reddy",
+                location: "Hyderabad",
+                bg: "#F3E6EE",
+                color: "#4A1E3E"
+              },
+              {
+                text: "GrowTabs are a lifesaver. I travel often, and this slow-release food keeps my plants lush for weeks.",
+                name: "Vikram Sethi",
+                location: "Mumbai",
+                bg: "#E6E8E3",
+                color: "#1F2925"
               }
             ].map((item, idx) => (
               <div
@@ -1150,7 +1158,8 @@ export const Home: React.FC<HomeProps> = ({
                   flexDirection: 'column',
                   justifyContent: 'space-between',
                   boxShadow: 'var(--shadow-sm)',
-                  minHeight: '285px'
+                  minHeight: '285px',
+                  whiteSpace: 'normal'
                 }}
               >
                 <div>
@@ -1217,6 +1226,7 @@ export const Home: React.FC<HomeProps> = ({
                 </div>
               </div>
             ))}
+            </div>
           </div>
         </div>
       </section>

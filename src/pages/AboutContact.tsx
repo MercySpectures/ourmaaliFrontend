@@ -132,7 +132,9 @@ export const AboutContact: React.FC = () => {
                 <div className="contact-card-text">
                   <h4 style={{ fontSize: '0.9rem', color: 'var(--primary-deep)', fontWeight: 700, margin: 0 }}>Call / WhatsApp</h4>
                   <p style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginTop: '0.2rem' }}>
-                    <a href="tel:+919755550866" style={{ textDecoration: 'underline', fontWeight: 700 }}>+91 97555 50866</a>
+                    <a href="tel:+919752719475" style={{ textDecoration: 'underline', fontWeight: 700 }}>+91 97527 19475</a>
+                    &nbsp;&nbsp;/&nbsp;&nbsp;
+                    <a href="tel:+919399453286" style={{ textDecoration: 'underline', fontWeight: 700 }}>+91 93994 53286</a>
                   </p>
                 </div>
               </div>
@@ -144,7 +146,10 @@ export const AboutContact: React.FC = () => {
                 <div className="contact-card-text">
                   <h4 style={{ fontSize: '0.9rem', color: 'var(--primary-deep)', fontWeight: 700, margin: 0 }}>Email Queries</h4>
                   <p style={{ fontSize: '0.8rem', color: 'var(--text-muted)', marginTop: '0.2rem' }}>
-                    <a href="mailto:maaliearth@gmail.com" style={{ textDecoration: 'underline', fontWeight: 700 }}>maaliearth@gmail.com</a>
+                    <a href="mailto:ourmaali.support@gmail.com" style={{ textDecoration: 'underline', fontWeight: 700 }}>ourmaali.support@gmail.com</a>
+                  </p>
+                  <p style={{ fontSize: '0.75rem', color: 'var(--text-muted)', marginTop: '0.15rem' }}>
+                    <a href="https://www.ourmaali.in" target="_blank" rel="noopener noreferrer" style={{ fontWeight: 700, color: 'var(--primary-main)' }}>www.ourmaali.in</a>
                   </p>
                 </div>
               </div>

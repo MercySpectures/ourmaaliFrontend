@@ -68,7 +68,7 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product, onViewDetails
         <div className="product-price-add-btn-row">
           <span className="product-price">₹{product.mrp}</span>
           <button
-            className="product-add-action-btn flex-center"
+            className="product-card-add-btn flex-center"
             onClick={(e) => {
               e.stopPropagation();
               onAddToCart(product);

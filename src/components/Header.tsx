@@ -101,12 +101,16 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, setCurrentPage, set
           <div className="ticker-text-wrapper">
             <span>⚡ NEXT DAY DELIVERY AVAILABLE IN INDORE</span>
             <span>🌱 FREE DELIVERY ON ALL ORDERS ABOVE ₹499</span>
+            <span>📞 CALL +91 97527 19475 FOR EXPERT PLANT ADVICE</span>
             <span>🏵️ GET 4 AIR-PURIFYING PLANTS AT JUST ₹699!</span>
-            <span>🛡️ 100% ORGANIC & SAFE FOR KIDS AND PETS</span>
+            <span>🛡️ 100% ORGANIC &amp; SAFE FOR KIDS AND PETS</span>
+            <span>🌐 VISIT US AT WWW.OURMAALI.IN</span>
             <span>⚡ NEXT DAY DELIVERY AVAILABLE IN INDORE</span>
             <span>🌱 FREE DELIVERY ON ALL ORDERS ABOVE ₹499</span>
+            <span>📞 CALL +91 97527 19475 FOR EXPERT PLANT ADVICE</span>
             <span>🏵️ GET 4 AIR-PURIFYING PLANTS AT JUST ₹699!</span>
-            <span>🛡️ 100% ORGANIC & SAFE FOR KIDS AND PETS</span>
+            <span>🛡️ 100% ORGANIC &amp; SAFE FOR KIDS AND PETS</span>
+            <span>🌐 VISIT US AT WWW.OURMAALI.IN</span>
           </div>
         </div>
       </div>
@@ -125,9 +129,27 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, setCurrentPage, set
             </button>
 
             {/* Logo */}
-            <div className="logo flex-center" style={{ gap: '0.4rem', cursor: 'pointer' }} onClick={() => navigateTo('home')}>
-              <Leaf size={24} style={{ color: 'var(--primary-main)' }} />
-              OUR<span>maali.</span>
+            <div className="logo flex-center" style={{ gap: '0.45rem', cursor: 'pointer' }} onClick={() => navigateTo('home')}>
+              <svg
+                viewBox="0 0 24 24"
+                width="25"
+                height="25"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2.5"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                style={{ color: 'var(--primary-main)', flexShrink: 0 }}
+              >
+                <path d="M12 2C6.5 7.5 6 14.5 12 20.5C18 14.5 17.5 7.5 12 2Z" fill="rgba(0, 181, 102, 0.08)" />
+                <path d="M12 2C6.5 7.5 6 14.5 12 20.5C18 14.5 17.5 7.5 12 2Z" />
+                <path d="M12 20.5V11" strokeWidth="2" />
+                <path d="M12 14.5L15 11.5" strokeWidth="2" />
+                <path d="M12 17L13.5 15.5" strokeWidth="2" />
+                <path d="M12 14.5L9 11.5" strokeWidth="2" />
+                <path d="M12 17L10.5 15.5" strokeWidth="2" />
+              </svg>
+              <span className="logo-our">our</span><span className="logo-maali">maali.</span>
             </div>
 
             {/* Search Bar in center */}
@@ -278,10 +300,28 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, setCurrentPage, set
         <div className="mobile-nav-backdrop" onClick={() => setIsMobileMenuOpen(false)} />
       )}
       <div className={`mobile-nav-drawer ${isMobileMenuOpen ? 'open' : ''}`}>
-        <div className="mobile-nav-header">
-          <div className="logo flex-center" style={{ gap: '0.4rem', fontSize: '1.5rem' }}>
-            <Leaf size={20} style={{ color: 'var(--primary-main)' }} />
-            OUR<span>maali.</span>
+         <div className="mobile-nav-header">
+          <div className="logo flex-center" style={{ gap: '0.45rem', fontSize: '1.5rem' }}>
+            <svg
+              viewBox="0 0 24 24"
+              width="21"
+              height="21"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="2.5"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+              style={{ color: 'var(--primary-main)', flexShrink: 0 }}
+            >
+              <path d="M12 2C6.5 7.5 6 14.5 12 20.5C18 14.5 17.5 7.5 12 2Z" fill="rgba(0, 181, 102, 0.08)" />
+              <path d="M12 2C6.5 7.5 6 14.5 12 20.5C18 14.5 17.5 7.5 12 2Z" />
+              <path d="M12 20.5V11" strokeWidth="2" />
+              <path d="M12 14.5L15 11.5" strokeWidth="2" />
+              <path d="M12 17L13.5 15.5" strokeWidth="2" />
+              <path d="M12 14.5L9 11.5" strokeWidth="2" />
+              <path d="M12 17L10.5 15.5" strokeWidth="2" />
+            </svg>
+            <span className="logo-our">our</span><span className="logo-maali">maali.</span>
           </div>
           <button className="header-btn" onClick={() => setIsMobileMenuOpen(false)}>
             <X size={22} />
@@ -318,81 +358,72 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, setCurrentPage, set
         <ul className="mobile-nav-links">
           <li>
             <button
-              className="mobile-nav-link"
+              className={`mobile-nav-link ${currentPage === 'home' ? 'active' : ''}`}
               onClick={() => navigateTo('home')}
-              style={{ fontWeight: currentPage === 'home' ? '700' : '400' }}
             >
               Home
             </button>
           </li>
           <li>
             <button
-              className="mobile-nav-link"
+              className={`mobile-nav-link ${currentPage === 'shop-plants' ? 'active' : ''}`}
               onClick={() => navigateTo('shop-plants')}
-              style={{ fontWeight: currentPage === 'shop-plants' ? '700' : '400' }}
             >
               Plants Collection
             </button>
           </li>
           <li>
             <button
-              className="mobile-nav-link"
+              className={`mobile-nav-link ${currentPage === 'shop-seeds' ? 'active' : ''}`}
               onClick={() => navigateTo('shop-seeds')}
-              style={{ fontWeight: currentPage === 'shop-seeds' ? '700' : '400' }}
             >
               Seeds Catalog
             </button>
           </li>
           <li>
             <button
-              className="mobile-nav-link"
+              className={`mobile-nav-link ${currentPage === 'shop-care' ? 'active' : ''}`}
               onClick={() => navigateTo('shop-care')}
-              style={{ fontWeight: currentPage === 'shop-care' ? '700' : '400' }}
             >
               Nutrition & Sprays
             </button>
           </li>
           <li>
             <button
-              className="mobile-nav-link"
+              className={`mobile-nav-link ${currentPage === 'shop-media' ? 'active' : ''}`}
               onClick={() => navigateTo('shop-media')}
-              style={{ fontWeight: currentPage === 'shop-media' ? '700' : '400' }}
             >
               Organic Soils
             </button>
           </li>
           <li>
             <button
-              className="mobile-nav-link"
+              className={`mobile-nav-link ${currentPage === 'shop-growtab' ? 'active' : ''}`}
               onClick={() => navigateTo('shop-growtab')}
-              style={{ fontWeight: currentPage === 'shop-growtab' ? '700' : '400' }}
             >
               GrowTab Tablets
             </button>
           </li>
           <li>
             <button
-              className="mobile-nav-link"
+              className={`mobile-nav-link ${currentPage === 'gifting' ? 'active' : ''}`}
               onClick={() => navigateTo('gifting')}
-              style={{ fontWeight: currentPage === 'gifting' ? '700' : '400' }}
             >
               Green Gifting
             </button>
           </li>
           <li>
             <button
-              className="mobile-nav-link"
+              className={`mobile-nav-link ${currentPage === 'contact' ? 'active' : ''}`}
               onClick={() => navigateTo('contact')}
-              style={{ fontWeight: currentPage === 'contact' ? '700' : '400' }}
             >
               Locate Studio
             </button>
           </li>
           <li>
             <button
-              className="mobile-nav-link"
+              className={`mobile-nav-link ${currentPage.startsWith('support') ? 'active' : ''}`}
               onClick={() => navigateTo('support-faq')}
-              style={{ fontWeight: currentPage.startsWith('support') ? '700' : '400' }}
             >
               FAQ & Tracker
             </button>

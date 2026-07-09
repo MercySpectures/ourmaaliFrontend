@@ -64,16 +64,17 @@ const AppContent: React.FC = () => {
 
   // Dynamic Browser Document Title & Meta Description for SEO
   useEffect(() => {
-    let title = 'Ourmaali — 100% Natural Plant Care Solutions';
-    let desc = 'Explore chemical-free, organic nutrition sprays, seaweed GrowTabs, waxy indoor plants, and premium compost mixes at Ourmaali Indore nursery store.';
+    let title = 'Ourmaali — 100% Natural Plant Care Solutions | Indore';
+    let desc = 'Explore chemical-free, organic nutrition sprays, seaweed GrowTabs, waxy indoor plants, and premium compost mixes at Ourmaali — India\'s premier organic plant store. www.ourmaali.in | +91 97527 19475';
     
     switch (currentPage) {
       case 'home':
-        title = 'Ourmaali — India\'s Premium Online Organic Plant Care Store';
+        title = 'Ourmaali — India\'s #1 Organic Plant Care Store | www.ourmaali.in';
+        desc = 'Shop 100% chemical-free plant sprays, GrowTabs, premium soils, seeds, and indoor plants at Ourmaali. Same-day delivery in Indore. Call +91 97527 19475.';
         break;
       case 'shop':
-        title = 'Shop Organic Plant Care, Nutrition & Indoor Plants | Ourmaali';
-        desc = 'Buy organic nutrition sprays, slow-release GrowTabs, waxy indoor plants, coco peat, and premium vermicompost with same-day Indore delivery.';
+        title = 'Shop Organic Plant Care, Plants, Seeds & GrowTabs | Ourmaali';
+        desc = 'Buy organic nutrition sprays, slow-release GrowTabs, indoor plants, coco peat, seeds, and premium vermicompost at www.ourmaali.in. Same-day Indore delivery.';
         break;
       case 'product-details':
         if (selectedProductId) {
@@ -91,8 +92,8 @@ const AppContent: React.FC = () => {
         title = 'Secure Checkout | Ourmaali Earth Science';
         break;
       case 'contact':
-        title = 'About Us & Potting Studio Contact | Ourmaali Indore';
-        desc = 'Contact Ourmaali at Banganga Main Road, Indore. Call +91-9755550866 or email maaliearth@gmail.com for expert gardening consultations.';
+        title = 'About Ourmaali & Contact Our Indore Potting Studio | ourmaali.in';
+        desc = 'Contact Ourmaali at Banganga Main Road, Indore (M.P). Call +91 9752719475 or +91 9399453286 or email ourmaali.support@gmail.com for expert plant consultations.';
         break;
       case 'policies-privacy':
         title = 'Privacy Policy | Ourmaali Earth Science';

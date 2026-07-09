@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useRef } from 'react';
 import { useCart } from '../context/CartContext';
-import { ShoppingBag, Search, Menu, X, Leaf, User } from 'lucide-react';
+import { ShoppingBag, Search, Menu, X, User } from 'lucide-react';
 import { products } from '../data/products';
 import type { Product } from '../data/products';
 
@@ -129,27 +129,37 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, setCurrentPage, set
             </button>
 
             {/* Logo */}
-            <div className="logo flex-center" style={{ gap: '0.45rem', cursor: 'pointer' }} onClick={() => navigateTo('home')}>
+            <div className="logo flex-center" style={{ gap: '0.48rem', cursor: 'pointer' }} onClick={() => navigateTo('home')}>
               <svg
                 viewBox="0 0 24 24"
-                width="25"
-                height="25"
+                width="26"
+                height="26"
                 fill="none"
-                stroke="currentColor"
-                strokeWidth="2.5"
                 strokeLinecap="round"
                 strokeLinejoin="round"
-                style={{ color: 'var(--primary-main)', flexShrink: 0 }}
+                style={{ flexShrink: 0 }}
               >
-                <path d="M12 2C6.5 7.5 6 14.5 12 20.5C18 14.5 17.5 7.5 12 2Z" fill="rgba(0, 181, 102, 0.08)" />
-                <path d="M12 2C6.5 7.5 6 14.5 12 20.5C18 14.5 17.5 7.5 12 2Z" />
-                <path d="M12 20.5V11" strokeWidth="2" />
-                <path d="M12 14.5L15 11.5" strokeWidth="2" />
-                <path d="M12 17L13.5 15.5" strokeWidth="2" />
-                <path d="M12 14.5L9 11.5" strokeWidth="2" />
-                <path d="M12 17L10.5 15.5" strokeWidth="2" />
+                <path
+                  d="M12 2C6.5 7.5 6 14.5 12 21C17.5 14.5 18 7.5 12 2Z"
+                  fill="rgba(0, 181, 102, 0.05)"
+                  stroke="var(--primary-main)"
+                  strokeWidth="2.2"
+                />
+                <path
+                  d="M12 9C9 12 9 17.5 12 21C15 17.5 15 12 12 9Z"
+                  fill="rgba(226, 155, 77, 0.1)"
+                  stroke="var(--warm-accent)"
+                  strokeWidth="1.5"
+                />
+                <path
+                  d="M12 21V15"
+                  stroke="var(--primary-main)"
+                  strokeWidth="2.2"
+                />
               </svg>
-              <span className="logo-our">our</span><span className="logo-maali">maali.</span>
+              <span className="logo-text">
+                <span className="logo-our">our</span><span className="logo-maali">maali</span><span className="logo-dot">.</span>
+              </span>
             </div>
 
             {/* Search Bar in center */}
@@ -304,24 +314,34 @@ export const Header: React.FC<HeaderProps> = ({ currentPage, setCurrentPage, set
           <div className="logo flex-center" style={{ gap: '0.45rem', fontSize: '1.5rem' }}>
             <svg
               viewBox="0 0 24 24"
-              width="21"
-              height="21"
+              width="22"
+              height="22"
               fill="none"
-              stroke="currentColor"
-              strokeWidth="2.5"
               strokeLinecap="round"
               strokeLinejoin="round"
-              style={{ color: 'var(--primary-main)', flexShrink: 0 }}
+              style={{ flexShrink: 0 }}
             >
-              <path d="M12 2C6.5 7.5 6 14.5 12 20.5C18 14.5 17.5 7.5 12 2Z" fill="rgba(0, 181, 102, 0.08)" />
-              <path d="M12 2C6.5 7.5 6 14.5 12 20.5C18 14.5 17.5 7.5 12 2Z" />
-              <path d="M12 20.5V11" strokeWidth="2" />
-              <path d="M12 14.5L15 11.5" strokeWidth="2" />
-              <path d="M12 17L13.5 15.5" strokeWidth="2" />
-              <path d="M12 14.5L9 11.5" strokeWidth="2" />
-              <path d="M12 17L10.5 15.5" strokeWidth="2" />
+              <path
+                d="M12 2C6.5 7.5 6 14.5 12 21C17.5 14.5 18 7.5 12 2Z"
+                fill="rgba(0, 181, 102, 0.05)"
+                stroke="var(--primary-main)"
+                strokeWidth="2.2"
+              />
+              <path
+                d="M12 9C9 12 9 17.5 12 21C15 17.5 15 12 12 9Z"
+                fill="rgba(226, 155, 77, 0.1)"
+                stroke="var(--warm-accent)"
+                strokeWidth="1.5"
+              />
+              <path
+                d="M12 21V15"
+                stroke="var(--primary-main)"
+                strokeWidth="2.2"
+              />
             </svg>
-            <span className="logo-our">our</span><span className="logo-maali">maali.</span>
+            <span className="logo-text">
+              <span className="logo-our">our</span><span className="logo-maali">maali</span><span className="logo-dot">.</span>
+            </span>
           </div>
           <button className="header-btn" onClick={() => setIsMobileMenuOpen(false)}>
             <X size={22} />

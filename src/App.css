@@ -241,18 +241,40 @@ select {
 .logo {
   font-family: var(--font-serif);
   font-size: 2.1rem;
-  letter-spacing: -0.03em;
+  letter-spacing: -0.04em;
   color: var(--primary-deep);
+  display: flex;
+  align-items: center;
+  text-transform: lowercase;
+  user-select: none;
+  transition: transform 0.2s ease;
+}
+
+.logo:hover {
+  transform: scale(1.02);
+}
+
+.logo .logo-text {
+  display: inline-flex;
+  align-items: baseline;
 }
 
 .logo .logo-our {
-  font-weight: 400;
-  color: inherit;
+  font-weight: 800;
+  color: var(--primary-deep);
 }
 
 .logo .logo-maali {
   font-weight: 800;
   color: var(--primary-main);
+  display: inline-block;
+}
+
+.logo .logo-dot {
+  color: var(--warm-accent);
+  font-weight: 900;
+  background: none;
+  -webkit-text-fill-color: var(--warm-accent);
 }
 
 .nav-links {
@@ -2624,13 +2646,23 @@ select {
    SPINNER ANIMATIONS FOR FOOTER WHEELS
    ============================================== */
 @keyframes spin-clockwise {
-  from { transform: rotate(0deg); }
-  to { transform: rotate(360deg); }
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
 }
 
 @keyframes spin-counter-clockwise {
-  from { transform: rotate(360deg); }
-  to { transform: rotate(0deg); }
+  from {
+    transform: rotate(360deg);
+  }
+
+  to {
+    transform: rotate(0deg);
+  }
 }
 
 /* ==============================================
@@ -2659,6 +2691,7 @@ select {
     scrollbar-width: none;
     -webkit-overflow-scrolling: touch;
   }
+
   .categories-carousel-row::-webkit-scrollbar {
     display: none;
   }
@@ -2726,6 +2759,7 @@ select {
 .shop-hero h1 {
   color: #FFF !important;
 }
+
 .shop-hero p {
   color: rgba(255, 255, 255, 0.9) !important;
 }
@@ -2754,7 +2788,7 @@ select {
   color: var(--primary-deep) !important;
   font-weight: bold;
   cursor: pointer;
-  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
   transition: all 0.2s ease;
   display: flex;
   align-items: center;
@@ -2875,6 +2909,7 @@ select {
     padding-bottom: 0.5rem;
     border-bottom: 2px solid var(--border-color);
   }
+
   .growtab-tabs::-webkit-scrollbar {
     display: none;
   }
@@ -2901,6 +2936,7 @@ select {
     align-items: stretch !important;
     gap: 0.75rem !important;
   }
+
   .details-action-row .qty-counter {
     width: 100% !important;
   }
@@ -2917,8 +2953,10 @@ select {
     margin-top: 1.5rem !important;
     box-shadow: 0 4px 15px rgba(11, 76, 54, 0.05) !important;
   }
+
   .comparison-table {
-    min-width: 650px !important; /* Forces comparison table columns to maintain width */
+    min-width: 650px !important;
+    /* Forces comparison table columns to maintain width */
     width: 100% !important;
   }
 }
@@ -2928,7 +2966,8 @@ select {
    ============================================== */
 @media (max-width: 900px) {
   .hero-floating-card {
-    display: none !important; /* Hides absolute elements bleeding off screen */
+    display: none !important;
+    /* Hides absolute elements bleeding off screen */
   }
 }
 
@@ -2972,6 +3011,7 @@ select {
     gap: 1.5rem !important;
     padding: 0.5rem 1rem 1.25rem 1rem !important;
   }
+
   .category-badge-circle {
     width: 75px !important;
     height: 75px !important;
@@ -2979,13 +3019,49 @@ select {
     box-shadow: 0 4px 12px rgba(11, 76, 54, 0.05) !important;
     transition: transform 0.2s ease !important;
   }
+
   .category-badge-item:active .category-badge-circle {
     transform: scale(0.95);
     border-color: var(--primary-main) !important;
   }
+
   .category-badge-label {
     font-size: 0.78rem !important;
     font-weight: 700 !important;
     margin-top: 0.35rem !important;
   }
+}
+
+/* ==============================================
+   FOOTER TEXTUAL LOGO LEGIBILITY OVERRIDES
+   ============================================== */
+.footer-brand h2 {
+  font-family: var(--font-serif);
+  font-size: 2.1rem;
+  letter-spacing: -0.04em;
+  text-transform: lowercase;
+}
+
+.footer-brand h2 .logo-text {
+  display: inline-flex;
+  align-items: baseline;
+}
+
+.footer-brand h2 .logo-our {
+  font-weight: 800;
+  color: #FFF !important;
+}
+
+.footer-brand h2 .logo-maali {
+  font-weight: 800;
+  color: var(--primary-accent) !important;
+  background: none !important;
+  -webkit-text-fill-color: var(--primary-accent) !important;
+}
+
+.footer-brand h2 .logo-dot {
+  color: var(--highlight-yellow) !important;
+  font-weight: 900;
+  background: none !important;
+  -webkit-text-fill-color: var(--highlight-yellow) !important;
 }

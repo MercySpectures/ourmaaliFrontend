@@ -1,5 +1,5 @@
 import React from 'react';
-import { Leaf, ArrowRight, Phone, Mail, MapPin } from 'lucide-react';
+import { ArrowRight, Phone, Mail, MapPin } from 'lucide-react';
 
 interface FooterProps {
   setCurrentPage: (page: string) => void;
@@ -16,27 +16,37 @@ export const Footer: React.FC<FooterProps> = ({ setCurrentPage }) => {
       <div className="container footer-grid">
         {/* Brand & Newsletter Column */}
         <div className="footer-brand">
-          <h2 className="flex-center" style={{ justifyContent: 'flex-start', gap: '0.5rem', marginBottom: '1rem', fontFamily: 'var(--font-serif)', fontSize: '2.1rem', fontWeight: 800, letterSpacing: '-0.03em', color: '#FFF' }}>
+          <h2 className="flex-center" style={{ justifyContent: 'flex-start', gap: '0.5rem', marginBottom: '1rem', fontFamily: 'var(--font-serif)', fontSize: '2.1rem', letterSpacing: '-0.03em', color: '#FFF' }}>
             <svg
               viewBox="0 0 24 24"
               width="28"
               height="28"
               fill="none"
-              stroke="currentColor"
-              strokeWidth="2.5"
               strokeLinecap="round"
               strokeLinejoin="round"
-              style={{ color: 'var(--primary-accent)', flexShrink: 0 }}
+              style={{ flexShrink: 0 }}
             >
-              <path d="M12 2C6.5 7.5 6 14.5 12 20.5C18 14.5 17.5 7.5 12 2Z" fill="rgba(53, 238, 122, 0.08)" />
-              <path d="M12 2C6.5 7.5 6 14.5 12 20.5C18 14.5 17.5 7.5 12 2Z" />
-              <path d="M12 20.5V11" strokeWidth="2" />
-              <path d="M12 14.5L15 11.5" strokeWidth="2" />
-              <path d="M12 17L13.5 15.5" strokeWidth="2" />
-              <path d="M12 14.5L9 11.5" strokeWidth="2" />
-              <path d="M12 17L10.5 15.5" strokeWidth="2" />
+              <path
+                d="M12 2C6.5 7.5 6 14.5 12 21C17.5 14.5 18 7.5 12 2Z"
+                fill="rgba(53, 238, 122, 0.05)"
+                stroke="var(--primary-accent)"
+                strokeWidth="2.2"
+              />
+              <path
+                d="M12 9C9 12 9 17.5 12 21C15 17.5 15 12 12 9Z"
+                fill="rgba(254, 208, 47, 0.1)"
+                stroke="var(--highlight-yellow)"
+                strokeWidth="1.5"
+              />
+              <path
+                d="M12 21V15"
+                stroke="var(--primary-accent)"
+                strokeWidth="2.2"
+              />
             </svg>
-            <span className="logo-our">our</span><span className="logo-maali" style={{ color: 'var(--primary-accent)' }}>maali.</span>
+            <span className="logo-text">
+              <span className="logo-our">our</span><span className="logo-maali" style={{ color: 'var(--primary-accent)' }}>maali</span><span className="logo-dot" style={{ color: 'var(--highlight-yellow)' }}>.</span>
+            </span>
           </h2>
           <p style={{ fontSize: '0.82rem', opacity: 0.85, lineHeight: '1.7', marginBottom: '1.5rem' }}>
             100% natural, chemical-free plant nutrition and protection sprays — formulated for Indian home gardens in Indore, M.P.

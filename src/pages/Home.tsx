@@ -208,7 +208,7 @@ export const Home: React.FC<HomeProps> = ({
               )}
 
               {currentHeroSlide === 1 && (
-                <div className="gifting-banner" style={{ gridTemplateColumns: '1.2fr 1fr', padding: '3.5rem 3rem', background: 'linear-gradient(135deg, #0B4C36 0%, #155E45 100%)', color: '#FFF' }}>
+                <div className="gifting-banner" style={{ background: 'linear-gradient(135deg, #0B4C36 0%, #155E45 100%)', color: '#FFF' }}>
                   <div className="gifting-content">
                     <span className="badge" style={{ backgroundColor: 'var(--highlight-yellow)', color: 'var(--primary-deep)' }}>Gift Green Collection</span>
                     <h2 style={{ fontSize: '2.75rem', color: '#FFF', marginTop: '1rem', fontWeight: 800 }}>Gift A Green Companion</h2>
@@ -226,7 +226,7 @@ export const Home: React.FC<HomeProps> = ({
               )}
 
               {currentHeroSlide === 2 && (
-                <div className="founder-section-wrapper" style={{ gridTemplateColumns: '1.2fr 1fr', padding: '3.5rem 3rem', backgroundColor: 'var(--highlight-yellow)', color: 'var(--primary-deep)', border: '1px solid var(--border-color)', boxShadow: 'var(--shadow-sm)' }}>
+                <div className="founder-section-wrapper" style={{ backgroundColor: 'var(--highlight-yellow)', color: 'var(--primary-deep)', border: '1px solid var(--border-color)', boxShadow: 'var(--shadow-sm)' }}>
                   <div className="founder-message" style={{ color: 'var(--primary-deep)' }}>
                     <span className="badge" style={{ backgroundColor: 'var(--primary-deep)', color: 'var(--highlight-yellow)' }}>Potting Studio Services</span>
                     <h2 style={{ fontSize: '2.75rem', color: 'var(--primary-deep)', marginTop: '1rem', fontWeight: 800 }}>Free Soil Consultations</h2>

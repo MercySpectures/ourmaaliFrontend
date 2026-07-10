@@ -1447,6 +1447,32 @@ select {
     font-size: 2.25rem;
   }
 
+  .gifting-banner,
+  .founder-section-wrapper {
+    grid-template-columns: 1fr !important;
+    padding: 2rem 1.5rem !important;
+    gap: 1.5rem !important;
+  }
+
+  .gifting-content h2,
+  .founder-message h2 {
+    font-size: 1.85rem !important;
+    margin-top: 0.75rem !important;
+  }
+
+  .gifting-content p,
+  .founder-message p {
+    font-size: 0.85rem !important;
+    margin: 1rem 0 !important;
+  }
+
+  .gifting-img-wrap,
+  .founder-img-wrap {
+    aspect-ratio: 1.5 !important;
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
   .hero-features-yellow-bar {
     grid-template-columns: repeat(2, 1fr);
     gap: 0.75rem;
@@ -2726,16 +2752,38 @@ select {
 
 @media (max-width: 900px) {
   .categories-carousel-row {
-    gap: 1.75rem;
-    justify-content: flex-start;
-    overflow-x: auto;
-    padding: 0.5rem 1rem 1.5rem 1rem;
-    scrollbar-width: none;
-    -webkit-overflow-scrolling: touch;
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    gap: 1.5rem !important;
+    justify-content: flex-start !important;
+    padding: 1rem 1rem 1.5rem 1rem !important;
+    scrollbar-width: none !important;
+    -webkit-overflow-scrolling: touch !important;
   }
 
   .categories-carousel-row::-webkit-scrollbar {
-    display: none;
+    display: none !important;
+  }
+
+  .category-badge-item {
+    flex-shrink: 0 !important;
+    width: 90px !important;
+  }
+
+  .category-badge-circle {
+    width: 78px !important;
+    height: 78px !important;
+    box-shadow: 0 4px 12px rgba(11, 76, 54, 0.08) !important;
+    border: 2px solid var(--border-color) !important;
+  }
+
+  .category-badge-label {
+    font-size: 0.8rem !important;
+    font-weight: 700 !important;
+    margin-top: 0.5rem !important;
+    text-align: center;
+    color: var(--primary-deep) !important;
   }
 }
 
@@ -3050,15 +3098,26 @@ select {
    ============================================== */
 @media (max-width: 600px) {
   .categories-carousel-row {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
     gap: 1.5rem !important;
-    padding: 0.5rem 1rem 1.25rem 1rem !important;
+    justify-content: flex-start !important;
+    padding: 1rem 1rem 1.5rem 1rem !important;
+    scrollbar-width: none !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+
+  .category-badge-item {
+    flex-shrink: 0 !important;
+    width: 90px !important;
   }
 
   .category-badge-circle {
-    width: 75px !important;
-    height: 75px !important;
-    border: 2px solid rgba(0, 181, 102, 0.12) !important;
-    box-shadow: 0 4px 12px rgba(11, 76, 54, 0.05) !important;
+    width: 78px !important;
+    height: 78px !important;
+    border: 2px solid rgba(0, 181, 102, 0.15) !important;
+    box-shadow: 0 4px 12px rgba(11, 76, 54, 0.08) !important;
     transition: transform 0.2s ease !important;
   }
 
@@ -3068,9 +3127,11 @@ select {
   }
 
   .category-badge-label {
-    font-size: 0.78rem !important;
+    font-size: 0.8rem !important;
     font-weight: 700 !important;
-    margin-top: 0.35rem !important;
+    margin-top: 0.5rem !important;
+    text-align: center;
+    color: var(--primary-deep) !important;
   }
 }
 
